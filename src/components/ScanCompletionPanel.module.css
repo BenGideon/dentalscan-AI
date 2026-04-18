@@ -1,0 +1,29 @@
+.panel{display:flex;flex-direction:column;min-height:100%;overflow:hidden;border:1px solid rgb(39 39 42);border-radius:32px;background:radial-gradient(circle at top right,rgba(37,99,235,.14),transparent 28%),linear-gradient(180deg,rgba(9,9,11,.98),rgba(24,24,27,.96));color:#fff;box-shadow:0 26px 70px rgba(15,23,42,.2)}
+.hero{display:flex;align-items:flex-start;justify-content:space-between;gap:1rem;padding:1.5rem 1.5rem 1.25rem;border-bottom:1px solid rgba(255,255,255,.08)}
+.eyebrow,.sectionTitle{font-size:.65rem;letter-spacing:.28em;text-transform:uppercase;color:rgb(113 113 122)}
+.title{margin-top:.35rem;font-size:clamp(1.75rem,2.4vw,2.35rem);line-height:1.05;font-weight:700}
+.subtitle{margin-top:.75rem;max-width:40rem;font-size:1rem;line-height:1.55;color:rgb(161 161 170)}
+.grid{display:grid;gap:1rem;padding:1rem}
+.viewsCard,.messageCard{display:flex;flex-direction:column;min-height:0;overflow:hidden;border:1px solid rgba(255,255,255,.08);border-radius:24px;background:rgba(24,24,27,.82)}
+.sectionHeader{padding:1rem 1rem .75rem;border-bottom:1px solid rgba(255,255,255,.08)}
+.sectionCopy{margin-top:.45rem;font-size:1rem;line-height:1.45;color:rgb(228 228 231)}
+.viewsGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.85rem;padding:1rem}
+.thumb{overflow:hidden;border:1px solid rgba(255,255,255,.08);border-radius:18px;background:rgb(9 9 11)}
+.thumbImage,.thumbPlaceholder{width:100%;height:9.5rem}
+.thumbImage{object-fit:cover}
+.thumbPlaceholder,.messageEmpty,.messageLoading{display:flex;align-items:center;justify-content:center;text-align:center}
+.thumbPlaceholder{color:rgb(82 82 91);font-size:.75rem}
+.thumbLabel{padding:.55rem .65rem;border-top:1px solid rgba(255,255,255,.08);font-size:.72rem;line-height:1.45;letter-spacing:.18em;text-transform:uppercase;color:rgb(212 212 216)}
+.messageBody{flex:1;min-height:14rem;overflow-y:auto;padding:1rem}
+.messageEmpty,.messageLoading{min-height:100%;color:rgb(113 113 122);font-size:.95rem;line-height:1.5}
+.messageList{display:flex;flex-direction:column;gap:.75rem}
+.bubble{max-width:min(100%,28rem);padding:.85rem 1rem;border-radius:18px;font-size:.95rem;line-height:1.55;overflow-wrap:anywhere;word-break:break-word;white-space:pre-wrap}
+.patientBubble{align-self:flex-end;background:linear-gradient(135deg,rgba(59,130,246,.28),rgba(96,165,250,.2));color:rgb(239 246 255)}
+.dentistBubble{align-self:flex-start;background:rgba(39,39,42,.98);color:rgb(244 244 245)}
+.composer{display:flex;gap:.75rem;padding:1rem;border-top:1px solid rgba(255,255,255,.08)}
+.input{flex:1;min-width:0;height:3rem;border:1px solid rgba(255,255,255,.1);border-radius:16px;background:rgb(9 9 11);padding:0 1rem;color:#fff;font-size:.95rem;outline:none}
+.input::placeholder{color:rgb(113 113 122)}
+.input:focus{border-color:rgb(96 165 250)}
+.sendButton{width:3rem;height:3rem;border:0;border-radius:16px;display:inline-flex;align-items:center;justify-content:center;background:linear-gradient(135deg,rgb(59 130 246),rgb(37 99 235));color:#fff;cursor:pointer}
+.sendButton:disabled{cursor:not-allowed;background:rgb(63 63 70)}
+@media (min-width:768px){.grid{grid-template-columns:minmax(0,1.1fr) minmax(19rem,.9fr)}.viewsGrid{grid-template-columns:repeat(3,minmax(0,1fr))}}
